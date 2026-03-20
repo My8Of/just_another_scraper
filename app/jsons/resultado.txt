@@ -1,0 +1,69 @@
+{
+"total" : 0 ,
+"download" : 0 ,
+"share" : 0 ,
+"items" : {
+"item_used_simple:syathiby-frame" : 77 ,
+"item_used_simple:rodja-2-frame" : 74 ,
+"item_used_studio:rodja-frame" : 15 ,
+"item_used_gallery:gallery-kias" : 6 ,
+"item_used_simple:rodja-frame" : 172 ,
+#####################################
+{
+"date" : " Friday, 20 Mar 2026 " ,
+"time" : " 8:00 AM SGT " ,
+"must_know" : [
+" Over 13,400 HDB flats reaching MOP in 2026 doubles last year's resale supply " ,
+" Private condo prices projected to rise 3-5% in 2026, averaging $2,350-$2,500 psf " ,
+" SORA mortgage rates at historic lows of 1.00%, expected to bottom in Q2 2026 "
+],
+"market_pulse" : [
+" HDB resale: 4-room flats projected $20,000 higher than 2025; 5-room flats +$30,000. Price growth expected 1-3% annually " ,
+#####################################
+# guardian.udon.v1 generated=2026-03-20T06:20:51 group=core minutes=120
+elliott|Elliott|37|message_bus|2026-03-20T06:20:13.410242|[2026-03-20 06:20:12] AUTO_LOOP: idle detected but no new backlog task available
+codex|Codex|4077|message_bus|2026-03-20T05:12:53.588021|[2026-03-20 05:12:52] NIGHT: Benchmark jitter 0.38ms, anti-blocage patch, log audit 4 files.
+memory|Memory|5935|message_bus|2026-03-20T04:41:55.295286|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages
+sigma|Sigma|5935|message_bus|2026-03-20T04:41:55.405370|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages
+nexus|Nexus|5935|message_bus|2026-03-20T04:41:55.432573|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages
+pulse|Pulse|5935|message_bus|2026-03-20T04:41:55.335011|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages
+brain|Brain|5938|agent_messages|2026-03-20T04:41:53|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages
+#####################################
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>h3x89 combined (test + Kill the Newsletter)</title>
+<link href="https://gist.githubusercontent.com/h3x89/4e3a61559fd6c02fb038a4238f6df494/raw/gist_feed.xml" rel="self"/>
+<updated>2026-03-20T05:20:50Z</updated>
+<id>urn:h3x89:combined-feed-1</id>
+<entry>
+<id>urn:home-lab:entry-1</id>
+<title>Pierwszy wpis testowy (home_lab)</title>
+#####################################
+2026-03-20 05:19:53,181 5760 [DEBUG] - XmlConfiguration is now operational
+2026-03-20 05:19:53,428 5760 [DEBUG] - Adding new type 'CygwinService' for type 'IAlternativeSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,428 5760 [DEBUG] - Adding new type 'CygwinService' for type 'IInstallSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,446 5760 [DEBUG] - Adding new type 'PythonService' for type 'IAlternativeSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,446 5760 [DEBUG] - Adding new type 'PythonService' for type 'IListSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,463 5760 [DEBUG] - Adding new type 'PythonService' for type 'IInstallSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,463 5760 [DEBUG] - Adding new type 'PythonService' for type 'IUninstallSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,476 5760 [DEBUG] - Adding new type 'RubyGemsService' for type 'IAlternativeSourceRunner' from assembly 'choco'
+2026-03-20 05:19:53,476 5760 [DEBUG] - Adding new typ
+#####################################
+{ "status" : " active " , "last_update" : 1773984043758 , "bot_name" : " Haruka Stable " }
+#####################################
+{
+"updated": "2026-03-20T13:20:39.974948+08:00",
+"today": {
+"tokens": 16267037,
+"messages": 58,
+"cost": 0.0,
+"deltaPercent": -63.7
+},
+"yesterday": {
+"tokens": 44864276,
+#####################################
+{
+"online": true,
+"uptime": 50472,
+"last_update": "2026-03-20T05:20:41.270906Z"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "287c537a-224b-41db-ba3d-9fe844f70987",
+    "created_at": "2026-03-20T02:21:03.478083",
+    "content": {
+      "type": "json",
+      "text": {
+        "total": 0,
+        "download": 0,
+        "share": 0,
+        "items": {
+          "item_used_simple:syathiby-frame": 77,
+          "item_used_simple:rodja-2-frame": 74,
+          "item_used_studio:rodja-frame": 15,
+          "item_used_gallery:gallery-kias": 6,
+          "item_used_simple:rodja-frame": 172
+        }
+      }
+    }
+  },
+  {
+    "id": "f81046df-7be5-4acb-8148-bd20df3113ab",
+    "created_at": "2026-03-20T02:21:03.478500",
+    "content": {
+      "type": "json",
+      "text": {
+        "date": " Friday, 20 Mar 2026 ",
+        "time": " 8:00 AM SGT ",
+        "must_know": [
+          " Over 13,400 HDB flats reaching MOP in 2026 doubles last year's resale supply ",
+          " Private condo prices projected to rise 3-5% in 2026, averaging $2,350-$2,500 psf ",
+          " SORA mortgage rates at historic lows of 1.00%, expected to bottom in Q2 2026 "
+        ],
+        "market_pulse": [
+          " HDB resale: 4-room flats projected $20,000 higher than 2025; 5-room flats +$30,000. Price growth expected 1-3% annually "
+        ]
+      }
+    }
+  },
+  {
+    "id": "14c43e73-134b-460d-9f8d-e145ef71ce51",
+    "created_at": "2026-03-20T02:21:03.478641",
+    "content": {
+      "type": "plain_text",
+      "text": "# guardian.udon.v1 generated=2026-03-20T06:20:51 group=core minutes=120\nelliott|Elliott|37|message_bus|2026-03-20T06:20:13.410242|[2026-03-20 06:20:12] AUTO_LOOP: idle detected but no new backlog task available\ncodex|Codex|4077|message_bus|2026-03-20T05:12:53.588021|[2026-03-20 05:12:52] NIGHT: Benchmark jitter 0.38ms, anti-blocage patch, log audit 4 files.\nmemory|Memory|5935|message_bus|2026-03-20T04:41:55.295286|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages\nsigma|Sigma|5935|message_bus|2026-03-20T04:41:55.405370|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages\nnexus|Nexus|5935|message_bus|2026-03-20T04:41:55.432573|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages\npulse|Pulse|5935|message_bus|2026-03-20T04:41:55.335011|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages\nbrain|Brain|5938|agent_messages|2026-03-20T04:41:53|[2026-03-20 04:41:53] CLEANUP: removed 1 stale telegram messages"
+    }
+  },
+  {
+    "id": "9472c5e5-0389-47e2-89d7-8f4d8a9ecbc5",
+    "created_at": "2026-03-20T02:21:03.478685",
+    "content": {
+      "type": "plain_text",
+      "text": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n<title>h3x89 combined (test + Kill the Newsletter)</title>\n<link href=\"https://gist.githubusercontent.com/h3x89/4e3a61559fd6c02fb038a4238f6df494/raw/gist_feed.xml\" rel=\"self\"/>\n<updated>2026-03-20T05:20:50Z</updated>\n<id>urn:h3x89:combined-feed-1</id>\n<entry>\n<id>urn:home-lab:entry-1</id>\n<title>Pierwszy wpis testowy (home_lab)</title>"
+    }
+  },
+  {
+    "id": "667f90ce-1ca2-45f2-a2c4-4bda52cc6ca8",
+    "created_at": "2026-03-20T02:21:03.478733",
+    "content": {
+      "type": "plain_text",
+      "text": "2026-03-20 05:19:53,181 5760 [DEBUG] - XmlConfiguration is now operational\n2026-03-20 05:19:53,428 5760 [DEBUG] - Adding new type 'CygwinService' for type 'IAlternativeSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,428 5760 [DEBUG] - Adding new type 'CygwinService' for type 'IInstallSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,446 5760 [DEBUG] - Adding new type 'PythonService' for type 'IAlternativeSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,446 5760 [DEBUG] - Adding new type 'PythonService' for type 'IListSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,463 5760 [DEBUG] - Adding new type 'PythonService' for type 'IInstallSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,463 5760 [DEBUG] - Adding new type 'PythonService' for type 'IUninstallSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,476 5760 [DEBUG] - Adding new type 'RubyGemsService' for type 'IAlternativeSourceRunner' from assembly 'choco'\n2026-03-20 05:19:53,476 5760 [DEBUG] - Adding new typ"
+    }
+  },
+  {
+    "id": "072c6dde-d964-4ab6-b33e-61103b8240b4",
+    "created_at": "2026-03-20T02:21:03.478770",
+    "content": {
+      "type": "json",
+      "text": {
+        "status": " active ",
+        "last_update": 1773984043758,
+        "bot_name": " Haruka Stable "
+      }
+    }
+  },
+  {
+    "id": "602a50d2-8335-4583-b7c7-4bffc479dfb2",
+    "created_at": "2026-03-20T02:21:03.478901",
+    "content": {
+      "type": "json",
+      "text": {
+        "updated": "2026-03-20T13:20:39.974948+08:00",
+        "today": {
+          "tokens": 16267037,
+          "messages": 58,
+          "cost": 0.0,
+          "deltaPercent": -63.7
+        },
+        "yesterday": {
+          "tokens": 44864276
+        }
+      }
+    }
+  },
+  {
+    "id": "58749948-bdb5-4b9d-b32c-a520b6beca6b",
+    "created_at": "2026-03-20T02:21:03.478934",
+    "content": {
+      "type": "json",
+      "text": {
+        "online": true,
+        "uptime": 50472,
+        "last_update": "2026-03-20T05:20:41.270906Z"
+      }
+    }
+  }
+]

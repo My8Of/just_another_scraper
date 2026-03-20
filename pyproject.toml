@@ -1,0 +1,13 @@
+[project]
+name = "c-gist"
+version = "0.1.0"
+description = "Async Gist Crawler"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx",
+    "beautifulsoup4",
+    "pydantic",
+    "colorlog>=6.10.1",
+    "transformers>=5.3.0",
+]
